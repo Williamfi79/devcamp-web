@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DevCamp Digital | Talleres de Tecnologia</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#inicio">DevCamp Digital</a>
+      <nav aria-label="Principal">
+        <a href="#cursos">Cursos</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#proyectos">Proyectos</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-text">
+          <p class="tag">Programacion, soporte y herramientas digitales</p>
+          <h1>Talleres tecnologicos para aprender creando.</h1>
+          <p>
+            Plataforma demostrativa para organizar cursos de informatica,
+            desarrollo web, robotica escolar y mantenimiento de computadoras.
+          </p>
+        </div>
+        <div class="classroom-visual" aria-label="Visual de aula digital">
+          <div class="screen">
+            <span class="tab active"></span>
+            <span class="tab"></span>
+            <span class="tab"></span>
+            <div class="code-line wide"></div>
+            <div class="code-line"></div>
+            <div class="code-line short"></div>
+          </div>
+          <div class="students">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="cursos" class="section">
+        <div class="heading-row">
+          <div>
+            <p class="tag">Cursos</p>
+            <h2>Rutas de aprendizaje</h2>
+          </div>
+          <div class="filters" aria-label="Filtros">
+            <button class="filter active" data-filter="todos">Todos</button>
+            <button class="filter" data-filter="codigo">Codigo</button>
+            <button class="filter" data-filter="soporte">Soporte</button>
+            <button class="filter" data-filter="creativo">Creativo</button>
+          </div>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card" data-type="codigo">
+            <span>Codigo</span>
+            <h3>Desarrollo Web Inicial</h3>
+            <p>HTML, CSS, JavaScript y publicacion en GitHub Pages.</p>
+            <strong>6 semanas</strong>
+          </article>
+          <article class="course-card" data-type="codigo">
+            <span>Codigo</span>
+            <h3>Java desde Cero</h3>
+            <p>Variables, condicionales, arreglos, POO y ejercicios guiados.</p>
+            <strong>8 semanas</strong>
+          </article>
+          <article class="course-card" data-type="soporte">
+            <span>Soporte</span>
+            <h3>Mantenimiento de PC</h3>
+            <p>Hardware, limpieza, diagnostico y buenas practicas de soporte.</p>
+            <strong>4 semanas</strong>
+          </article>
+          <article class="course-card" data-type="soporte">
+            <span>Soporte</span>
+            <h3>Redes LAN Basicas</h3>
+            <p>Direccionamiento IP, routers, cableado e impresoras compartidas.</p>
+            <strong>5 semanas</strong>
+          </article>
+          <article class="course-card" data-type="creativo">
+            <span>Creativo</span>
+            <h3>Diseno con Figma</h3>
+            <p>Wireframes, prototipos y presentacion de interfaces web.</p>
+            <strong>4 semanas</strong>
+          </article>
+          <article class="course-card" data-type="creativo">
+            <span>Creativo</span>
+            <h3>Video para Proyectos</h3>
+            <p>Edicion basica, narrativa visual y publicacion de evidencias.</p>
+            <strong>3 semanas</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="agenda" class="section agenda-band">
+        <p class="tag">Agenda</p>
+        <h2>Semana demostrativa</h2>
+        <div class="schedule">
+          <article><strong>Lunes</strong><span>HTML y estructura semantica</span></article>
+          <article><strong>Martes</strong><span>CSS responsive</span></article>
+          <article><strong>Miercoles</strong><span>Diagnostico de PC</span></article>
+          <article><strong>Jueves</strong><span>Redes y conectividad</span></article>
+          <article><strong>Viernes</strong><span>Demo de proyectos</span></article>
+        </div>
+      </section>
+
+      <section id="proyectos" class="section projects">
+        <div>
+          <p class="tag">Portafolio</p>
+          <h2>Proyectos que un estudiante puede publicar</h2>
+          <p>
+            La idea es que cada taller termine con una evidencia visible:
+            una pagina web, una app simple o una guia tecnica en GitHub.
+          </p>
+        </div>
+        <div class="project-list">
+          <article>
+            <strong>Landing personal</strong>
+            <span>Perfil, habilidades y contacto.</span>
+          </article>
+          <article>
+            <strong>Registro de incidencias</strong>
+            <span>Formulario y tabla de seguimiento.</span>
+          </article>
+          <article>
+            <strong>Guia de mantenimiento</strong>
+            <span>Checklist tecnico para equipos.</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>DevCamp Digital - Proyecto de portafolio</span>
+      <a href="https://github.com/Williamfi79">GitHub</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
